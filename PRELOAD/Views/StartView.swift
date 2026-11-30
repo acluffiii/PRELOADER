@@ -83,10 +83,8 @@ struct StartView: View {
                 // guarantees every control stays reachable if it doesn't.
                 ScrollView {
                     VStack(spacing: 14) {
-                        Text("Preloader")
-                            .font(.system(size: 44, weight: .black, design: .rounded))
-                            .foregroundStyle(.white)
-
+                        // The poster already has the PRELOADER wordmark. A second title here
+                        // sat on top of it. Tagline, score, and buttons keep the same spacing.
                         Text("Read the serial. Load the right shelf. Leave what's not yours alone.")
                             .font(.subheadline)
                             .multilineTextAlignment(.center)
